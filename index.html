@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divina Luz Joyas | Elegancia y Sofisticación</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <button class="icon-btn" id="btn-admin-login" title="Acceso Administrador">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            </button>
+            
+            <a href="#" class="logo">
+                Divina Luz
+                <span>JOYAS</span>
+            </a>
+            
+            <div class="nav-icons">
+                <button class="icon-btn" id="btn-cart">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=2000&auto=format&fit=crop" alt="Joyas elegantes" class="hero-img">
+        <div class="hero-content">
+            <h2>Brilla con luz propia</h2>
+            <p>Descubre nuestra nueva colección de piezas únicas, diseñadas para resaltar tu belleza natural con elegancia y sofisticación.</p>
+            <a href="#catalogo" class="btn btn-primary">Ver Colección</a>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalogo" class="products-section container">
+        <div class="catalog-toolbar">
+            <div class="filters" id="category-filters">
+                <button class="filter-btn active" data-cat="all">Todas</button>
+                <button class="filter-btn" data-cat="Anillos">Anillos</button>
+                <button class="filter-btn" data-cat="Collares">Collares</button>
+                <button class="filter-btn" data-cat="Pulseras">Pulseras</button>
+                <button class="filter-btn" data-cat="Aritos">Aritos</button>
+            </div>
+            
+            <div class="search-bar">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <input type="text" id="search-input" placeholder="Buscar joyas...">
+            </div>
+            
+            <button class="btn btn-gold admin-only" id="btn-add-product">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                Nuevo Producto
+            </button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="product-grid" id="product-grid">
+            <!-- Products will be injected here by JS -->
+        </div>
+        
+        <div id="empty-state" class="empty-state" style="display:none;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <h3>No se encontraron productos</h3>
+            <p>Intenta con otra búsqueda o categoría.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="logo" style="color: white; align-items: flex-start;">
+                        Divina Luz
+                        <span style="color: #AAA;">JOYAS</span>
+                    </a>
+                    <p style="margin-top: 16px;">Piezas exclusivas que capturan la esencia de la feminidad. Hechas con pasión y detalle para acompañarte en tus mejores momentos.</p>
+                </div>
+                <div>
+                    <h4>Contacto</h4>
+                    <p>📍 Buenos Aires, Argentina</p>
+                    <p>✉️ hola@divinaluzjoyas.com</p>
+                    <p>📱 +54 9 11 1234-5678</p>
+                </div>
+                <div>
+                    <h4>Síguenos</h4>
+                    <p>Únete a nuestra comunidad en Instagram para enterarte de las últimas novedades.</p>
+                    <div class="social-links">
+                        <a href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                        <a href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Divina Luz Joyas. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" id="wa-float" class="wa-float" target="_blank" title="Chatea con nosotros">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- Cart Modal -->
+    <div class="modal-overlay" id="modal-cart">
+        <div class="modal cart-modal">
+            <div class="modal-header">
+                <h3>Mi Carrito</h3>
+                <button class="close-btn" data-close="modal-cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+            <div class="modal-body" id="cart-items">
+                <!-- Cart items injected here -->
+            </div>
+            <div class="modal-footer" style="flex-direction: column;">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total-price">$0</span>
+                </div>
+                <button class="btn btn-gold" id="btn-checkout" style="width: 100%;">Finalizar Compra por WhatsApp</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Product Modal -->
+    <div class="modal-overlay" id="modal-admin-product">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 id="admin-modal-title">Nuevo Producto</h3>
+                <button class="close-btn" data-close="modal-admin-product">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="form-product">
+                    <input type="hidden" id="prod-id">
+                    
+                    <div class="form-group">
+                        <label class="form-label">Imagen del Producto</label>
+                        <div class="image-upload-area" id="image-drop-area">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                            <p style="margin-top: 8px; font-size: 0.85rem;">Haz clic para subir una imagen</p>
+                            <input type="file" id="prod-image-file" accept="image/*" style="display: none;">
+                        </div>
+                        <img src="" id="prod-image-preview" class="image-preview">
+                        <input type="hidden" id="prod-image-b64">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Nombre de la Joya</label>
+                        <input type="text" id="prod-title" class="form-control" required placeholder="Ej. Anillo Solitario de Oro">
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                        <div class="form-group">
+                            <label class="form-label">Precio ($)</label>
+                            <input type="number" id="prod-price" class="form-control" required min="0" placeholder="Ej. 15000">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Stock</label>
+                            <input type="number" id="prod-stock" class="form-control" required min="0" value="1">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Categoría</label>
+                        <select id="prod-cat" class="form-control" required>
+                            <option value="Anillos">Anillos</option>
+                            <option value="Collares">Collares</option>
+                            <option value="Pulseras">Pulseras</option>
+                            <option value="Aritos">Aritos</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Descripción Breve</label>
+                        <textarea id="prod-desc" class="form-control" placeholder="Detalles de la joya..."></textarea>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="prod-is-new">
+                        <label for="prod-is-new" style="font-size: 0.85rem;">Marcar como Nuevo Ingreso</label>
+                    </div>
+
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline" data-close="modal-admin-product">Cancelar</button>
+                <button type="submit" form="form-product" class="btn btn-primary">Guardar Producto</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Settings Modal (for Whatsapp Number) -->
+    <div class="modal-overlay" id="modal-admin-settings">
+        <div class="modal" style="max-width: 400px;">
+            <div class="modal-header">
+                <h3>Configuración</h3>
+                <button class="close-btn" data-close="modal-admin-settings">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label class="form-label">Número de WhatsApp (con código de país)</label>
+                    <input type="text" id="config-wa" class="form-control" placeholder="Ej. 5491112345678">
+                    <small style="color: var(--color-text-muted); font-size: 0.75rem; margin-top: 4px; display: block;">No uses el símbolo + ni espacios.</small>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="btn-save-config">Guardar</button>
+                <button class="btn btn-outline" id="btn-logout">Salir del Admin</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
